@@ -49,10 +49,10 @@ EventManagement-Starter/
 ```
 
 ## Phân chia phát triển nhóm
-- Thành viên 1: `login.php`, `register.php`, `logout.php`, `profile.php`, `includes/auth.php`
-- Thành viên 2: `index.php`, `event.php`, `admin/events.php`, `admin/event-form.php` (bổ sung upload ảnh và hoàn thiện CRUD)
-- Thành viên 3: `actions/register-event.php`, `actions/cancel-registration.php`
-- Thành viên 4: `my-events.php`
-- Thành viên 5: `admin/index.php`, giao diện dùng chung, tích hợp và kiểm thử
+- Phạm Khắc Long: `login.php`, `register.php`, `logout.php`, `profile.php`, `includes/auth.php`
+- Trần Thị Bảo Trân: `index.php`, `event.php`, `admin/events.php`, `admin/event-form.php` (bổ sung upload ảnh và hoàn thiện CRUD)
+- Phạm Nhất Huy: `actions/register-event.php`, `actions/cancel-registration.php`
+- Nguyễn Trần Khánh Lâm: `my-events.php`
+- Đặng Phúc Hải Tịnh: `admin/index.php`, giao diện dùng chung, tích hợp và kiểm thử
 
 Các thành viên cần thống nhất thay đổi database trước khi sửa `database.sql`. Source hiện tại là khung khởi đầu; một số phần như upload ảnh, chỉnh sửa hồ sơ, quản lý danh mục và quản lý người dùng cần được nhóm phát triển tiếp.
