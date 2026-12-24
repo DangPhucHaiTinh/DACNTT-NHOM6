@@ -71,11 +71,11 @@ EventManagement/
 
 | STT | Thành viên | Công việc |
 |---|---|---|
-| 1 | [Tên thành viên 1] | Tài khoản và phân quyền |
-| 2 | [Tên thành viên 2] | Quản lý sự kiện |
-| 3 | [Tên thành viên 3] | Đăng ký tham gia sự kiện |
-| 4 | [Tên thành viên 4] | Quản lý sự kiện cá nhân và lịch sử |
-| 5 | [Tên thành viên 5] | Admin Dashboard và tích hợp |
+| 1 | Phạm Khắc Long | Tài khoản và phân quyền |
+| 2 | Nguyễn Thị Bảo Trân | Quản lý sự kiện |
+| 3 | Phạm Nhất Huy | Đăng ký tham gia sự kiện |
+| 4 | Nguyễn Trần Khánh Lâm | Quản lý sự kiện cá nhân và lịch sử |
+| 5 | Đặng Phúc Hải Tịnh | Admin Dashboard và tích hợp |
 
 ---
 
