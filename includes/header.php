@@ -8,24 +8,24 @@ $user = current_user();
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($pageTitle) ?> | Event Management</title>
-    <link rel="stylesheet" href="/EventManagement-Starter/assets/css/style.css">
+    <link rel="stylesheet" href="/DACNTT-NHOM6-main/assets/css/style.css">
 </head>
 <body>
 <header class="site-header">
     <div class="container nav-wrap">
-        <a class="brand" href="/EventManagement-Starter/">Event<span>ly</span></a>
+        <a class="brand" href="/DACNTT-NHOM6-main/">Event<span>ly</span></a>
         <nav>
-            <a href="/EventManagement-Starter/">Sự kiện</a>
+            <a href="/DACNTT-NHOM6-main/">Sự kiện</a>
             <?php if ($user): ?>
-                <a href="/EventManagement-Starter/my-events.php">Sự kiện của tôi</a>
+                <a href="/DACNTT-NHOM6-main/my-events.php">Sự kiện của tôi</a>
                 <?php if ($user['role'] === 'admin'): ?>
-                    <a href="/EventManagement-Starter/admin/index.php">Quản trị</a>
+                    <a href="/DACNTT-NHOM6-main/admin/index.php">Quản trị</a>
                 <?php endif; ?>
-                <span class="nav-user"><?= e($user['name']) ?></span>
-                <a class="btn btn-outline btn-small" href="/EventManagement-Starter/logout.php">Đăng xuất</a>
+                <a href="/DACNTT-NHOM6-main/profile.php"><?= e($user['name']) ?></a>
+                <a class="btn btn-outline btn-small" href="/DACNTT-NHOM6-main/logout.php">Đăng xuất</a>
             <?php else: ?>
-                <a href="/EventManagement-Starter/login.php">Đăng nhập</a>
-                <a class="btn btn-primary btn-small" href="/EventManagement-Starter/register.php">Đăng ký</a>
+                <a href="/DACNTT-NHOM6-main/login.php">Đăng nhập</a>
+                <a class="btn btn-primary btn-small" href="/DACNTT-NHOM6-main/register.php">Đăng ký</a>
             <?php endif; ?>
         </nav>
     </div>

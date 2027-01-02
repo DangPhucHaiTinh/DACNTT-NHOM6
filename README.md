@@ -17,12 +17,12 @@ Bộ source khởi tạo cho đồ án website quản lý sự kiện, sử dụ
 - Admin: thêm, sửa sự kiện, chuyển sự kiện sang trạng thái hủy và xem dashboard cơ bản.
 
 ## Cài đặt bằng XAMPP
-1. Giải nén thư mục `EventManagement-Starter` vào `C:\xampp\htdocs\`.
+1. Giải nén thư mục `DACNTT-NHOM6-main` vào `C:\xampp\htdocs\`.
 2. Mở XAMPP và bật Apache, MySQL.
 3. Truy cập `http://localhost/phpmyadmin`.
 4. Import file `database.sql`.
 5. Kiểm tra thông tin kết nối trong `config/database.php`.
-6. Truy cập `http://localhost/EventManagement-Starter/`.
+6. Truy cập `http://localhost/DACNTT-NHOM6-main/`.
 
 ## Tài khoản quản trị mẫu
 Sau khi import database:
@@ -33,7 +33,7 @@ Sau khi import database:
 
 ## Cấu trúc
 ```text
-EventManagement-Starter/
+DACNTT-NHOM6-main/
 ├── admin/
 ├── assets/
 ├── config/
@@ -56,3 +56,14 @@ EventManagement-Starter/
 - Đặng Phúc Hải Tịnh: `admin/index.php`, giao diện dùng chung, tích hợp và kiểm thử
 
 Các thành viên cần thống nhất thay đổi database trước khi sửa `database.sql`. Source hiện tại là khung khởi đầu; một số phần như upload ảnh, chỉnh sửa hồ sơ, quản lý danh mục và quản lý người dùng cần được nhóm phát triển tiếp.
+
+
+## Lưu ý khi tích hợp
+Source ZIP này hiện chưa có các trang `login.php`, `register.php`, `logout.php`, `event.php` và `my-events.php`. Các trang này thuộc phần Authentication / Event detail / My Events của các thành viên phụ trách. Khi truy cập Admin mà chưa có phiên đăng nhập, `require_admin()` sẽ chuyển hướng đến `login.php`; nếu file đăng nhập chưa được ghép vào source thì trình duyệt sẽ báo 404. Hãy nhận các file này từ thành viên phụ trách trước khi kiểm thử luồng đăng nhập và phân quyền.
+
+## Các phần đã bổ sung trong bản tích hợp
+- Đăng ký tài khoản User, đăng nhập, đăng xuất và cập nhật hồ sơ.
+- Tài khoản Admin mẫu được tạo từ `database.sql`: `admin@example.com` / `password`.
+- Admin Dashboard, quản lý sự kiện, quản lý đăng ký và quản lý người dùng/phân quyền.
+- Đăng ký công khai luôn tạo role `user`; không cho tự chọn quyền Admin.
+- Đổi mật khẩu Admin mẫu sau khi đăng nhập thử nghiệm.
