@@ -55,6 +55,21 @@ CREATE TABLE registrations (
     INDEX idx_reg_event_status (event_id,status)
 ) ENGINE=InnoDB;
 
+DROP TABLE IF EXISTS event_history;
+
+CREATE TABLE event_history (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    event_id INT UNSIGNED NULL,
+    user_id INT UNSIGNED NULL,
+    action ENUM('created','updated','cancelled','registered','unregistered') NOT NULL,
+    details JSON NULL,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT fk_hist_event FOREIGN KEY (event_id) REFERENCES events(id) ON DELETE SET NULL,
+    CONSTRAINT fk_hist_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE SET NULL,
+    INDEX idx_hist_user (user_id, created_at),
+    INDEX idx_hist_event (event_id, created_at)
+) ENGINE=InnoDB;
+
 INSERT INTO users (name,email,password,role) VALUES
 ('Administrator','admin@example.com',
 '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi','admin');
