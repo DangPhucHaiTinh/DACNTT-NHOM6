@@ -56,7 +56,7 @@ require __DIR__ . '/includes/header.php';
 <?php foreach ($events as $event): ?>
     <article class="event-card">
         <?php if ($event['image']): ?>
-            <img class="event-image" src="/EventManagement-Starter/uploads/<?= e($event['image']) ?>" alt="<?= e($event['title']) ?>">
+            <img class="event-image" src="/DACNTT-NHOM6-main/uploads/<?= e($event['image']) ?>" alt="<?= e($event['title']) ?>">
         <?php else: ?>
             <div class="event-placeholder">EVENT</div>
         <?php endif; ?>
@@ -65,7 +65,7 @@ require __DIR__ . '/includes/header.php';
             <h3><?= e($event['title']) ?></h3>
             <p class="muted">📍 <?= e($event['location']) ?></p>
             <p class="muted">🗓 <?= date('d/m/Y H:i', strtotime($event['start_at'])) ?></p>
-            <a class="btn btn-dark btn-block" href="/EventManagement-Starter/event.php?id=<?= (int)$event['id'] ?>">Xem chi tiết</a>
+            <a class="btn btn-dark btn-block" href="/DACNTT-NHOM6-main/event.php?id=<?= (int)$event['id'] ?>">Xem chi tiết</a>
         </div>
     </article>
 <?php endforeach; ?>
